@@ -47,7 +47,7 @@
     </div>
     <div style="background: #e8f8f5; border: 1px solid #27ae60; padding: 20px; border-radius: 8px; text-align: center;">
         <div style="font-size: 0.9em; color: #27ae60; font-weight: 600; text-transform: uppercase;">Purchasing Power</div>
-        <div style="font-size: 1.8em; color: #27ae60; font-weight: bold; margin-top: 10px;">77584.6</div>
+        <div style="font-size: 1.8em; color: #27ae60; font-weight: bold; margin-top: 10px;">77466.4</div>
     </div>
 </div>
 
@@ -58,11 +58,11 @@
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Polk County, Oregon</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
-        With a Purchasing Power Index of <strong>77584.6</strong>, a median household income of <strong>$81,318</strong> in Polk County, Oregon has the equivalent buying power of 
-        <strong>$63,090,245</strong> in an average U.S. county.
+        With a Purchasing Power Index of <strong>77466.4</strong>, a median household income of <strong>$81,318</strong> in Polk County, Oregon has the equivalent buying power of 
+        <strong>$62,994,127</strong> in an average U.S. county.
     </p>
     <p style="font-size: 1.05em; line-height: 1.7;">
-        Because the Housing Rent index is <strong>91.0</strong> (vs. the national average of 100), housing is the primary driver of the local cost of living. 
+        Because the Housing Rent index is <strong>90.9</strong> (vs. the national average of 100), housing is the primary driver of the local cost of living. 
         Prospective residents should budget carefully for rent or mortgage payments, even if everyday goods and services feel relatively affordable.
     </p>
 </div>
@@ -106,7 +106,7 @@
             labels: ['Overall Cost', 'Goods', 'Services', 'Housing (Rents)'],
             datasets: [{
                 label: 'Polk County, Oregon',
-                data: [104.8, 104.8, 109.2, 91.0],
+                data: [105.0, 104.8, 109.2, 90.9],
                 backgroundColor: 'rgba(26, 61, 92, 0.2)',
                 borderColor: '#1a3d5c',
                 pointBackgroundColor: '#1a3d5c',
@@ -128,7 +128,7 @@
     });
 
     // 2. RPP Trend Chart
-    const rppTrendData = {"2010": 99.43, "2011": 99.789, "2012": 101.125, "2013": 100.175, "2014": 99.745, "2015": 101.119, "2016": 99.593, "2017": 101.474, "2018": 104.657, "2019": 103.811, "2020": 103.243, "2021": 103.15, "2022": 106.612, "2023": 104.812};
+    const rppTrendData = {"2010": 99.43, "2011": 99.789, "2012": 101.125, "2013": 100.175, "2014": 99.745, "2015": 101.119, "2016": 99.593, "2017": 101.474, "2018": 104.657, "2019": 103.811, "2020": 103.243, "2021": 104.057, "2022": 106.68, "2023": 104.972};
     const rppYears = Object.keys(rppTrendData).sort();
     const rppValues = rppYears.map(y => rppTrendData[y]);
     
