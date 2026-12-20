@@ -314,3 +314,18 @@ h1 {
     color: #888; 
     margin-left: 5px; 
 }
+/* P1: COUNTY LINKS (similar purchasing power counties) */
+.county-links {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+}
+.county-links li a {
+  color: #1a3d5c;
+  text-decoration: none;
+  font-weight: 500;
+}
+.county-links li a:hover { text-decoration: underline; }

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology &amp; Data Sources — U.S. Cost of Living Data Hub</title>
+    <meta name="description" content="How the U.S. Cost of Living Data Hub sources and calculates county cost-of-living data: BEA Regional Price Parities, Census ACS 5-Year Estimates, the Purchasing Power Index formula, and limitations.">
+    
+    <link rel="canonical" href="https://costofliving.dataindp.com/methodology.html">
+    <meta property="og:title" content="Methodology &amp; Data Sources — U.S. Cost of Living Data Hub">
+    <meta property="og:description" content="How the U.S. Cost of Living Data Hub sources and calculates county cost-of-living data: BEA Regional Price Parities, Census ACS 5-Year Estimates, the Purchasing Power Index formula, and limitations.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://costofliving.dataindp.com/methodology.html">
+    <meta property="og:site_name" content="U.S. Cost of Living Data Hub">
+    <meta property="og:image" content="https://costofliving.dataindp.com/static/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/static/favicon.png">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "U.S. Cost of Living Data Hub",
+  "url": "https://costofliving.dataindp.com",
+  "description": "Explore county-level cost of living, housing rents, goods, and services indices across the U.S.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Cost of Living Data Hub",
+    "url": "https://costofliving.dataindp.com"
+  }
+}
+    </script>
+
+    <!-- 🆕 외부 CSS 로드 -->
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2850461542641038"
+       crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
+    <!-- Chart.js (상세 페이지용) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-left">
+            <a href="/" class="logo">U.S. Cost of Living Data</a>
+            <a href="https://dataindp.com" class="nav-btn">Go Data in DP ↗</a>
+        </div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+
+<article>
+<h1>Methodology &amp; Data Sources</h1>
+
+<p class="lead">
+  The U.S. Cost of Living Data Hub publishes county-level cost of living and
+  purchasing power data built exclusively on public and openly licensed sources.
+  This page documents every source, formula, and update cycle so you can
+  evaluate the numbers yourself.
+</p>
+
+<h2>Data Sources</h2>
+<table class="data-table">
+  <thead>
+    <tr><th>Indicator</th><th>Source</th><th>License</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Regional Price Parities (overall, goods, services, rents)</td>
+      <td>U.S. Bureau of Economic Analysis (BEA) — Real Personal Consumption Expenditures by State and Metro Area: Regional Price Parities (SARPP), 2010–2023</td>
+      <td>Public domain (U.S. government work)</td>
+    </tr>
+    <tr>
+      <td>Median household income</td>
+      <td>U.S. Census Bureau — American Community Survey (ACS) 5-Year Estimates, 2015–2023 (via Census Data API)</td>
+      <td>Public domain (CC0)</td>
+    </tr>
+    <tr>
+      <td>Median rent &amp; rent burden</td>
+      <td>U.S. Census Bureau — ACS 5-Year Estimates (B25064, B25070 tables)</td>
+      <td>Public domain (CC0)</td>
+    </tr>
+    <tr>
+      <td>Demographics (age, education, homeownership)</td>
+      <td>U.S. Census Bureau — ACS 5-Year Estimates</td>
+      <td>Public domain (CC0)</td>
+    </tr>
+    <tr>
+      <td>Unemployment rate</td>
+      <td>U.S. Bureau of Labor Statistics (BLS) — Local Area Unemployment Statistics</td>
+      <td>Public domain</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Calculation Methods</h2>
+<h3>Purchasing Power Index</h3>
+<p>
+  The Purchasing Power Index measures how far a typical income goes in a
+  county relative to the national average. It is calculated as:
+</p>
+<p>
+  <strong>Purchasing Power Index = (Median Household Income ÷ RPP Overall) × 100</strong>
+</p>
+<p>
+  A score above 100 means the median income stretches further than the
+  national average after adjusting for local prices; below 100 means local
+  costs consume more of it. Because both income and prices come from the same
+  county, the index is comparable across all 3222 counties.
+</p>
+<h3>Cost Structure Breakdown</h3>
+<p>
+  BEA publishes RPPs in four categories — Overall (RALL), Goods (RGoods),
+  Services (RServices), and Rents (RRent). We show each county's four values
+  against the national average of 100, so you can see whether a county is
+  expensive because of housing, services, or goods.
+</p>
+<h3>Historical Trends</h3>
+<p>
+  Each county page charts RPP, median income, and median rent from 2010 (RPP)
+  and 2015 (ACS) through 2023, so changes are visible rather than
+  implied from a single snapshot.
+</p>
+
+<h2>Update Cadence</h2>
+<p>
+  Data pipeline refreshed 2026-12-20. BEA RPPs are released annually
+  (typically each fall, covering the prior calendar year); ACS 5-Year
+  estimates are released each December (covering the prior five years).
+  Every page displays its coverage period explicitly — currently
+  <strong>Data through 2023</strong>.
+</p>
+
+<h2>Known Limitations</h2>
+<ul>
+  <li>BEA RPPs are modeled price-level indices, not a consumer price index for a specific market basket; they measure relative price levels across counties, not inflation over time.</li>
+  <li>ACS 5-Year estimates are survey-based and carry sampling error, especially in small counties — treat small differences (±2 index points) as noise.</li>
+  <li>RPP "rents" covers shelter costs broadly; it may not match a specific apartment's list price.</li>
+  <li>The Purchasing Power Index assumes the median household earns the median income in the county where it lives — commuters are not modeled.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>
+  Questions about the data or a correction request:
+  <a href="mailto:indp1015@gmail.com">indp1015@gmail.com</a>
+</p>
+
+<p style="font-size:0.85em; color:#888; margin-top:20px;">
+  <strong>Attribution:</strong> BEA, Census, and BLS data are U.S. government
+  works in the public domain.
+</p>
+</article>
+
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 U.S. Cost of Living Data Hub. All rights reserved.</p>
+        <p>
+            <a href="/about.html">About</a> | 
+            <a href="/methodology.html">Methodology</a> | 
+            <a href="/privacy.html">Privacy Policy</a> | 
+            <a href="/terms.html">Terms of Service</a> | 
+            <a href="/contact.html">Contact</a>
+        </p>
+        <p>
+            <span style="font-weight: bold;">More U.S. Data:</span>
+            <a href="https://housing.dataindp.com/">Housing</a> |
+            <a href="https://mortgage.dataindp.com/">Mortgage</a> |
+            <a href="https://propertytax.dataindp.com/">Property Tax</a> |
+            <a href="https://insurance.dataindp.com/">Insurance</a> |
+            <a href="https://solar.dataindp.com/">Solar</a>
+        </p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-20.</p>
+    </footer>
+</body>
+</html>
