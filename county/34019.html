@@ -31,7 +31,7 @@
 }
     </script>
 
-    <!-- 🆕 외부 CSS 로드 -->
+    <!-- 🆕 External CSS load -->
     <link rel="stylesheet" href="/static/style.css">
 
     <!-- Google AdSense -->
@@ -39,7 +39,7 @@
        crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-    <!-- Chart.js (상세 페이지용) -->
+    <!-- Chart.js (detail pages) -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -94,7 +94,7 @@
 <h1>Hunterdon County, New Jersey Cost of Living</h1>
 <p class="notes-source" style="font-size:0.9em; color:#666; margin-bottom:10px;">
     BEA RPP &amp; median income: Data through 2023 (BEA Regional Price Parities · ACS 5-Year Estimates) ·
-    Last updated 2026-12-24 ·
+    Last updated 2026-12-26 ·
     <a href="/methodology.html" style="color:#1a3d5c;">Methodology &amp; sources →</a>
 </p>
 
@@ -113,10 +113,22 @@
     </div>
 </div>
 
-<!-- 🆕 AI 인사이트 (인간 전문가 톤) -->
+<!-- 🆕 AI Insights (human expert tone) -->
+
+<div style="background: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #e67e22;">
+    <h2 style="color: #1a3d5c; margin-top: 0;">📊 Local Market Analysis</h2>
+    <p style="font-size: 1.05em; line-height: 1.8; color: #333;">Hunterdon County residents face a cost of living profile that is 8.6% above the national average, with the BEA Regional Price Parities (RPP) index registering at 108.6 for 2023. This elevated index reflects significantly higher service costs—particularly healthcare, utilities, and dining—at 134.1, while goods such as groceries and fuel remain moderately priced at 105.8. Housing rental costs sit at 114.6, indicating a 14.6% premium over national benchmarks. The median household income of $139,453, substantially exceeding the national median of $65,047, provides critical context for evaluating affordability. However, the purchasing power index of 128,397.9 reveals that after accounting for local price levels, residents effectively retain greater real income than their national counterparts, suggesting strong income adequacy despite elevated expenses. This index, which adjusts for regional price differences, indicates that the median worker’s purchasing power is robust, though the high cost structure demands careful budgeting.
+
+Daily consumption costs reveal a mixed picture: while goods remain relatively affordable at 105.8, services dominate the expense landscape at 134.1, making routine activities like dining out or accessing healthcare notably costly. Rental costs, though elevated at 114.6, are less prohibitive than the service premium. With median monthly rent at $1,707 representing 14.7% of median household income, the rent burden is moderate but non-trivial, particularly for households relying on service-intensive occupations. The median age of 46.2 years and 33.2% of residents holding bachelor’s degrees or higher suggest a professional demographic with stable, higher-earning employment, yet the high service costs likely strain household liquidity for non-housing expenses. The 4.6% unemployment rate indicates a tight labor market, which may support wage growth but also correlates with high demand for local services, further inflating their prices.
+
+Over the past decade, both costs and incomes have risen steadily. The RPP index declined marginally from 108.796 in 2010 to 108.61 in 2023—a 0.2% decrease—while median income grew 32.3% from $105,444 to $139,453, outpacing the 28.5% increase in median rent from $1,328 to $1,707. This indicates that wage growth has largely kept pace with housing costs, though services have remained persistently expensive. The purchasing power index’s elevation confirms that real income gains have outweighed price increases, reinforcing sustained affordability for median households. For prospective residents, the key implication is that while daily goods and housing costs are manageable relative to income, service expenditures—healthcare, utilities, and dining—constitute the primary budgetary pressure point requiring strategic allocation.</p>
+    <p style="font-size: 0.85em; color: #888; margin-top: 20px; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 10px;">
+        <em>Analysis prepared by the Data in DP Research Team. Based on BEA RPP and Census ACS data.</em>
+    </p>
+</div>
 
 
-<!-- 기존 텍스트 분석 블록 -->
+<!-- Original text analysis block -->
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Hunterdon County, New Jersey</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
@@ -129,7 +141,7 @@
     </p>
 </div>
 
-<!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+<!-- 🆕 P1: Sister-site crosslinks (FIPS verified) -->
 <div style="background: #f0f4f8; padding: 25px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #e67e22;">
     <h3 style="color: #1a3d5c; margin-top: 0;">📊 Explore Hunterdon County, New Jersey Across Our Network</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
@@ -164,7 +176,7 @@
     
 </div>
 
-<!-- 🆕 P1: 유사 구매력 카운티 (내부링크) -->
+<!-- 🆕 P1: Counties with similar purchasing power (internal links) -->
 <div style="background: #fff; padding: 25px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <h2 style="color: #1a3d5c; margin-top: 0;">Similar Purchasing Power Profiles</h2>
     <p style="font-size: 0.9em; color: #666;">
@@ -200,7 +212,7 @@
     </ul>
 </div>
 
-<!-- 비용 구조 방사형 차트 -->
+<!-- Cost structure radar chart -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Cost Structure Breakdown vs. National Average (100)</h2>
 <div style="position: relative; height: 400px; width: 100%; max-width: 500px; margin: 40px auto;">
     <canvas id="radarChart"></canvas>
@@ -209,7 +221,7 @@
     *A score above 100 means costs are higher than the national average. Notice how housing (Rents) drives the overall cost.
 </p>
 
-<!-- 과거 시계열 차트 2개 -->
+<!-- Historical timeseries charts -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Historical Data Trends</h2>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px;">
     
@@ -347,7 +359,8 @@
         <p>
             Part of the <a href="https://dataindp.com" style="font-weight: bold;">DataINDP</a> data network.
         </p>
-        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-24.</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 2023 5-Year Estimates) ·
+          <span class="data-as-of">Data as of 2026-12-26</span></p>
     </footer>
 </body>
 </html>

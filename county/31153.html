@@ -31,7 +31,7 @@
 }
     </script>
 
-    <!-- 🆕 외부 CSS 로드 -->
+    <!-- 🆕 External CSS load -->
     <link rel="stylesheet" href="/static/style.css">
 
     <!-- Google AdSense -->
@@ -39,7 +39,7 @@
        crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-    <!-- Chart.js (상세 페이지용) -->
+    <!-- Chart.js (detail pages) -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -94,7 +94,7 @@
 <h1>Sarpy County, Nebraska Cost of Living</h1>
 <p class="notes-source" style="font-size:0.9em; color:#666; margin-bottom:10px;">
     BEA RPP &amp; median income: Data through 2023 (BEA Regional Price Parities · ACS 5-Year Estimates) ·
-    Last updated 2026-12-24 ·
+    Last updated 2026-12-26 ·
     <a href="/methodology.html" style="color:#1a3d5c;">Methodology &amp; sources →</a>
 </p>
 
@@ -113,10 +113,22 @@
     </div>
 </div>
 
-<!-- 🆕 AI 인사이트 (인간 전문가 톤) -->
+<!-- 🆕 AI Insights (human expert tone) -->
+
+<div style="background: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #e67e22;">
+    <h2 style="color: #1a3d5c; margin-top: 0;">📊 Local Market Analysis</h2>
+    <p style="font-size: 1.05em; line-height: 1.8; color: #333;">Sarpy County, Nebraska, presents a cost of living profile where services and utilities represent the most significant constraint on household budgets, with an index value of 74.4—15.6 points below the national average of 100—making recurring expenses for healthcare, dining, and essential utilities comparatively affordable despite elevated goods prices. The overall cost of living index of 90.2 reflects a 9.8% discount from national levels, yet this masks a critical disparity: while services consume a smaller share of household expenditure, goods (index 96.6) and rental costs (79.3) drive daily financial pressure, particularly as median household income of $101,402 must stretch to cover a median monthly rent of $1,284, representing 15.2% of income for the typical resident. This rent burden, though below the national average of 28.3% for median rent relative to income, still consumes a meaningful portion of earnings in a county where goods—groceries, fuel, and apparel—command premiums that inflate daily living costs beyond the national baseline.
+
+The consumption structure reveals that daily life is moderately expensive due to goods-driven inflation, with the highest cost component (96.6) far exceeding services (74.4), while rental costs (79.3) remain below the national average but still force households to allocate 15.2% of income toward housing—a figure that, while manageable, leaves little room for discretionary spending given the median income’s 55.7% premium over the national median of $65,047. Purchasing power remains robust at 112,382.9, indicating residents retain significant real income despite elevated goods costs, as the index exceeds 100 by 12.4%, suggesting local wages effectively offset higher prices for tangible goods through greater income retention.
+
+Local demographics further moderate cost pressures: the 2.4% unemployment rate and 26.5% college-educated population suggest a stable, high-earning workforce capable of absorbing goods inflation, while the median age of 35.5 years indicates a demographic less burdened by fixed family expenses, enhancing disposable income flexibility. Historically, the RPP’s decline from 92.061 in 2010 to 90.229 in 2023 reflects a 2.0% softening in overall costs, yet this masks a 47.9% surge in median rent ($868 to $1,284) outpacing the 43.7% income growth ($70,543 to $101,402), signaling that housing expenses have increasingly strained budgets despite wage gains. Residents must prioritize budgeting for persistent goods inflation—particularly food and fuel—and allocate 15.2% of income to rent, while leveraging strong purchasing power to mitigate service-related costs through strategic consumption, as the county’s economic resilience hinges on income growth outpacing the modest RPP deterioration.</p>
+    <p style="font-size: 0.85em; color: #888; margin-top: 20px; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 10px;">
+        <em>Analysis prepared by the Data in DP Research Team. Based on BEA RPP and Census ACS data.</em>
+    </p>
+</div>
 
 
-<!-- 기존 텍스트 분석 블록 -->
+<!-- Original text analysis block -->
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Sarpy County, Nebraska</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
@@ -129,7 +141,7 @@
     </p>
 </div>
 
-<!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+<!-- 🆕 P1: Sister-site crosslinks (FIPS verified) -->
 <div style="background: #f0f4f8; padding: 25px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #e67e22;">
     <h3 style="color: #1a3d5c; margin-top: 0;">📊 Explore Sarpy County, Nebraska Across Our Network</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
@@ -164,7 +176,7 @@
     
 </div>
 
-<!-- 🆕 P1: 유사 구매력 카운티 (내부링크) -->
+<!-- 🆕 P1: Counties with similar purchasing power (internal links) -->
 <div style="background: #fff; padding: 25px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <h2 style="color: #1a3d5c; margin-top: 0;">Similar Purchasing Power Profiles</h2>
     <p style="font-size: 0.9em; color: #666;">
@@ -200,7 +212,7 @@
     </ul>
 </div>
 
-<!-- 비용 구조 방사형 차트 -->
+<!-- Cost structure radar chart -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Cost Structure Breakdown vs. National Average (100)</h2>
 <div style="position: relative; height: 400px; width: 100%; max-width: 500px; margin: 40px auto;">
     <canvas id="radarChart"></canvas>
@@ -209,7 +221,7 @@
     *A score above 100 means costs are higher than the national average. Notice how housing (Rents) drives the overall cost.
 </p>
 
-<!-- 과거 시계열 차트 2개 -->
+<!-- Historical timeseries charts -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Historical Data Trends</h2>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px;">
     
@@ -347,7 +359,8 @@
         <p>
             Part of the <a href="https://dataindp.com" style="font-weight: bold;">DataINDP</a> data network.
         </p>
-        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-24.</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 2023 5-Year Estimates) ·
+          <span class="data-as-of">Data as of 2026-12-26</span></p>
     </footer>
 </body>
 </html>

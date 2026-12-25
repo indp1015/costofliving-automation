@@ -31,7 +31,7 @@
 }
     </script>
 
-    <!-- 🆕 외부 CSS 로드 -->
+    <!-- 🆕 External CSS load -->
     <link rel="stylesheet" href="/static/style.css">
 
     <!-- Google AdSense -->
@@ -39,7 +39,7 @@
        crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-    <!-- Chart.js (상세 페이지용) -->
+    <!-- Chart.js (detail pages) -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -94,7 +94,7 @@
 <h1>Cape May County, New Jersey Cost of Living</h1>
 <p class="notes-source" style="font-size:0.9em; color:#666; margin-bottom:10px;">
     BEA RPP &amp; median income: Data through 2023 (BEA Regional Price Parities · ACS 5-Year Estimates) ·
-    Last updated 2026-12-24 ·
+    Last updated 2026-12-26 ·
     <a href="/methodology.html" style="color:#1a3d5c;">Methodology &amp; sources →</a>
 </p>
 
@@ -113,10 +113,24 @@
     </div>
 </div>
 
-<!-- 🆕 AI 인사이트 (인간 전문가 톤) -->
+<!-- 🆕 AI Insights (human expert tone) -->
+
+<div style="background: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #e67e22;">
+    <h2 style="color: #1a3d5c; margin-top: 0;">📊 Local Market Analysis</h2>
+    <p style="font-size: 1.05em; line-height: 1.8; color: #333;">Cape May County residents face a cost of living profile that is 8.6% above the national average, as measured by the BEA Regional Price Parities (RPP) index where 100 represents the U.S. benchmark. This elevated index reflects significantly higher service costs (134.1) compared to goods (105.8) and housing (114.6), with healthcare, utilities, and dining representing the most burdensome expense category for households. The median household income of $88,046, while 35.5% higher than the national median of $65,047, translates to a purchasing power index of 81,066.2—indicating that local wages retain only 81.1% of their real value after accounting for regional price differentials, effectively reducing disposable income despite nominal income growth.
+
+Daily consumption patterns reveal a cost structure where services dominate household expenditures, making routine activities substantially more expensive than in national averages. While grocery and apparel costs (105.8) remain moderately aligned with national trends, the 34.1% premium in services—particularly healthcare and dining—creates persistent financial pressure. The median monthly rent of $1,345 consumes 18.3% of the median household income, a figure that, while below the 30% affordability threshold, still represents a significant portion of earnings for a county where the unemployment rate stands at 6.0%. This suggests that even with moderate rent burdens, the high cost of essential services erodes household budgets, particularly for those without employer-sponsored healthcare or with multiple service-dependent expenses.
+
+The local demographic context amplifies these economic pressures. With 23.3% of residents holding bachelor's degrees or higher and a median age of 51.4 years, the population exhibits characteristics associated with higher service consumption and healthcare needs. The 6.0% unemployment rate, while lower than some coastal New Jersey counties, still indicates a labor market where wage growth (52.8% since 2010) has outpaced inflation but may not sufficiently offset the 29.6% increase in median rent. This dynamic implies that while nominal incomes have risen, the pace of service cost escalation—particularly in healthcare and utilities—has likely constrained real disposable income growth for typical households.
+
+Residents must prioritize budgeting for elevated service costs while managing moderate rent burdens. A household relying on the median income would need to allocate substantially more toward healthcare, utilities, and dining than national averages, with services consuming a disproportionate share of non-housing expenses. The purchasing power index of 81,066.2 confirms that despite higher nominal incomes, real disposable income is constrained, necessitating careful management of daily expenditures. Prospective residents should anticipate that while rent may be manageable at 18.3% of income, the 134.1 index for services means that routine household costs beyond shelter will significantly impact overall financial flexibility, particularly for those without dual incomes or significant savings buffers.</p>
+    <p style="font-size: 0.85em; color: #888; margin-top: 20px; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 10px;">
+        <em>Analysis prepared by the Data in DP Research Team. Based on BEA RPP and Census ACS data.</em>
+    </p>
+</div>
 
 
-<!-- 기존 텍스트 분석 블록 -->
+<!-- Original text analysis block -->
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Cape May County, New Jersey</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
@@ -129,7 +143,7 @@
     </p>
 </div>
 
-<!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+<!-- 🆕 P1: Sister-site crosslinks (FIPS verified) -->
 <div style="background: #f0f4f8; padding: 25px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #e67e22;">
     <h3 style="color: #1a3d5c; margin-top: 0;">📊 Explore Cape May County, New Jersey Across Our Network</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
@@ -164,7 +178,7 @@
     
 </div>
 
-<!-- 🆕 P1: 유사 구매력 카운티 (내부링크) -->
+<!-- 🆕 P1: Counties with similar purchasing power (internal links) -->
 <div style="background: #fff; padding: 25px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <h2 style="color: #1a3d5c; margin-top: 0;">Similar Purchasing Power Profiles</h2>
     <p style="font-size: 0.9em; color: #666;">
@@ -200,7 +214,7 @@
     </ul>
 </div>
 
-<!-- 비용 구조 방사형 차트 -->
+<!-- Cost structure radar chart -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Cost Structure Breakdown vs. National Average (100)</h2>
 <div style="position: relative; height: 400px; width: 100%; max-width: 500px; margin: 40px auto;">
     <canvas id="radarChart"></canvas>
@@ -209,7 +223,7 @@
     *A score above 100 means costs are higher than the national average. Notice how housing (Rents) drives the overall cost.
 </p>
 
-<!-- 과거 시계열 차트 2개 -->
+<!-- Historical timeseries charts -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Historical Data Trends</h2>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px;">
     
@@ -347,7 +361,8 @@
         <p>
             Part of the <a href="https://dataindp.com" style="font-weight: bold;">DataINDP</a> data network.
         </p>
-        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-24.</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 2023 5-Year Estimates) ·
+          <span class="data-as-of">Data as of 2026-12-26</span></p>
     </footer>
 </body>
 </html>

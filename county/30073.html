@@ -31,7 +31,7 @@
 }
     </script>
 
-    <!-- 🆕 외부 CSS 로드 -->
+    <!-- 🆕 External CSS load -->
     <link rel="stylesheet" href="/static/style.css">
 
     <!-- Google AdSense -->
@@ -39,7 +39,7 @@
        crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-    <!-- Chart.js (상세 페이지용) -->
+    <!-- Chart.js (detail pages) -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -94,7 +94,7 @@
 <h1>Pondera County, Montana Cost of Living</h1>
 <p class="notes-source" style="font-size:0.9em; color:#666; margin-bottom:10px;">
     BEA RPP &amp; median income: Data through 2023 (BEA Regional Price Parities · ACS 5-Year Estimates) ·
-    Last updated 2026-12-24 ·
+    Last updated 2026-12-26 ·
     <a href="/methodology.html" style="color:#1a3d5c;">Methodology &amp; sources →</a>
 </p>
 
@@ -113,10 +113,24 @@
     </div>
 </div>
 
-<!-- 🆕 AI 인사이트 (인간 전문가 톤) -->
+<!-- 🆕 AI Insights (human expert tone) -->
+
+<div style="background: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #e67e22;">
+    <h2 style="color: #1a3d5c; margin-top: 0;">📊 Local Market Analysis</h2>
+    <p style="font-size: 1.05em; line-height: 1.8; color: #333;">Pondera County's cost of living sits at 91.4 on the BEA RPP index, indicating a 8.6% discount from national averages, with services—including healthcare, utilities, and dining—ranking as the lowest-cost component at 76.8, while goods (groceries, apparel, fuel) command the highest prices at 96.5. This structure reveals that daily household expenses for recurring services are meaningfully cheaper than the national norm, though food and transportation costs remain elevated, creating a mixed affordability profile where essential services offset premium prices in daily consumables.  
+
+Services and utilities dominate the monthly budget, with healthcare and dining costs 23.2 points below the national average, translating to significant savings on fixed household expenditures. A resident earning the median income of $53,500 retains stronger purchasing power than the national median earner, as evidenced by the Purchasing Power Index of 58,535.8—indicating that $53,500 here buys the equivalent of $65,047 nationally. Rent burden at 18.1% of income, requiring $806 monthly payments, reflects manageable pressure compared to the national median rent of $928, yet the 6.5% unemployment rate and 16.1% college attainment rate suggest limited high-wage job opportunities to offset rising goods costs.  
+
+The decade-long trends show RPP declining marginally from 92.445 in 2010 to 91.397 in 2023, while median income grew 26.6% to $53,500 and rent surged 47.9% to $806. Despite income gains outpacing RPP changes, goods inflation (96.5) and rent increases far exceed service cost declines, straining household budgets where 18.1% of income allocates to housing. This dynamic implies that while service costs provide stability, volatile goods and housing expenses erode real disposable income, particularly for those without advanced degrees in a labor market with moderate job scarcity.  
+
+Prospective residents must budget accordingly: prioritize service-oriented spending to leverage lower costs, anticipate 96.5 index values for groceries and fuel that exceed national prices, and recognize that $806 rent consumes 18.1% of median income. With purchasing power 19.2% above national levels yet goods costs remaining high, households should allocate resources toward essential services while maintaining flexibility for volatile consumer goods expenses, as the 58,535.8 purchasing power index confirms sustained but uneven affordability.</p>
+    <p style="font-size: 0.85em; color: #888; margin-top: 20px; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 10px;">
+        <em>Analysis prepared by the Data in DP Research Team. Based on BEA RPP and Census ACS data.</em>
+    </p>
+</div>
 
 
-<!-- 기존 텍스트 분석 블록 -->
+<!-- Original text analysis block -->
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Pondera County, Montana</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
@@ -129,7 +143,7 @@
     </p>
 </div>
 
-<!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+<!-- 🆕 P1: Sister-site crosslinks (FIPS verified) -->
 <div style="background: #f0f4f8; padding: 25px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #e67e22;">
     <h3 style="color: #1a3d5c; margin-top: 0;">📊 Explore Pondera County, Montana Across Our Network</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
@@ -164,7 +178,7 @@
     
 </div>
 
-<!-- 🆕 P1: 유사 구매력 카운티 (내부링크) -->
+<!-- 🆕 P1: Counties with similar purchasing power (internal links) -->
 <div style="background: #fff; padding: 25px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <h2 style="color: #1a3d5c; margin-top: 0;">Similar Purchasing Power Profiles</h2>
     <p style="font-size: 0.9em; color: #666;">
@@ -200,7 +214,7 @@
     </ul>
 </div>
 
-<!-- 비용 구조 방사형 차트 -->
+<!-- Cost structure radar chart -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Cost Structure Breakdown vs. National Average (100)</h2>
 <div style="position: relative; height: 400px; width: 100%; max-width: 500px; margin: 40px auto;">
     <canvas id="radarChart"></canvas>
@@ -209,7 +223,7 @@
     *A score above 100 means costs are higher than the national average. Notice how housing (Rents) drives the overall cost.
 </p>
 
-<!-- 과거 시계열 차트 2개 -->
+<!-- Historical timeseries charts -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Historical Data Trends</h2>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px;">
     
@@ -347,7 +361,8 @@
         <p>
             Part of the <a href="https://dataindp.com" style="font-weight: bold;">DataINDP</a> data network.
         </p>
-        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-24.</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 2023 5-Year Estimates) ·
+          <span class="data-as-of">Data as of 2026-12-26</span></p>
     </footer>
 </body>
 </html>

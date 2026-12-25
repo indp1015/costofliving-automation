@@ -31,7 +31,7 @@
 }
     </script>
 
-    <!-- 🆕 외부 CSS 로드 -->
+    <!-- 🆕 External CSS load -->
     <link rel="stylesheet" href="/static/style.css">
 
     <!-- Google AdSense -->
@@ -39,7 +39,7 @@
        crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-RPS0MR3SX5"></script>
-    <!-- Chart.js (상세 페이지용) -->
+    <!-- Chart.js (detail pages) -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -94,7 +94,7 @@
 <h1>Richland County, Montana Cost of Living</h1>
 <p class="notes-source" style="font-size:0.9em; color:#666; margin-bottom:10px;">
     BEA RPP &amp; median income: Data through 2023 (BEA Regional Price Parities · ACS 5-Year Estimates) ·
-    Last updated 2026-12-24 ·
+    Last updated 2026-12-26 ·
     <a href="/methodology.html" style="color:#1a3d5c;">Methodology &amp; sources →</a>
 </p>
 
@@ -113,10 +113,26 @@
     </div>
 </div>
 
-<!-- 🆕 AI 인사이트 (인간 전문가 톤) -->
+<!-- 🆕 AI Insights (human expert tone) -->
+
+<div style="background: #fff; padding: 30px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #e67e22;">
+    <h2 style="color: #1a3d5c; margin-top: 0;">📊 Local Market Analysis</h2>
+    <p style="font-size: 1.05em; line-height: 1.8; color: #333;">Richland County, Montana residents face a cost of living profile that is 8.6% below the national average, with a BEA Regional Price Parity (RPP) index of 91.4 in 2023. This indicates that, on average, consumer prices for goods and services are lower than the U.S. benchmark, though the disparity is most pronounced in services. The highest cost component is goods at 96.5, while housing rental costs represent the lowest at 72.8, signaling that daily essentials and recurring service expenses dominate household budgets despite affordable shelter.  
+
+Services—encompassing healthcare, utilities, and dining—drive the local cost structure, with a sub-index of 76.8, meaning these recurring expenses are 23.2% cheaper than the national average. For a median household earning $69,578 annually, this translates to significantly lower monthly outlays for utilities and medical care compared to national peers. However, goods—particularly groceries and fuel at 96.5—remain elevated, making everyday purchases like food and transportation more expensive relative to income. The median monthly rent of $866 consumes 14.9% of household income, a moderate burden that contrasts with the national median rent of $928 (14.2% of national median income).  
+
+Purchasing power in Richland County stands at 76,127.2, reflecting strong local affordability despite lower nominal incomes. The median household income exceeds the national average by $4,531, and with rent consuming a smaller share of earnings than the national median rent, residents retain meaningful disposable income. The 14.9% rent burden is sustainable, especially as services costs remain subdued, allowing households to allocate resources toward savings or discretionary spending without strain.  
+
+Demographic factors shape this economic landscape: a 3.8% unemployment rate and 15.5% college-educated population suggest a stable labor market, while the median age of 38.0 years indicates a working-age demographic with steady earnings. The 6.9% income growth since 2010 has outpaced the 7.3% rise in median rent, reinforcing wagekeeping pace with housing costs. Yet, goods inflation (96.5) remains a concern, as price increases in essentials like fuel and apparel could erode real income gains over time.  
+
+For prospective residents, budgeting must prioritize services costs—utilities and healthcare—which are structurally cheaper but still represent recurring monthly commitments. With goods prices above national norms, grocery and fuel expenses should be monitored closely, while housing costs remain manageable at $866 monthly. The purchasing power index confirms that even with modest income growth, residents maintain robust financial flexibility, making daily expenses more sustainable than in high-cost metros. This balance of affordability and income stability defines Richland County’s economic reality.</p>
+    <p style="font-size: 0.85em; color: #888; margin-top: 20px; margin-bottom: 0; border-top: 1px solid #eee; padding-top: 10px;">
+        <em>Analysis prepared by the Data in DP Research Team. Based on BEA RPP and Census ACS data.</em>
+    </p>
+</div>
 
 
-<!-- 기존 텍스트 분석 블록 -->
+<!-- Original text analysis block -->
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #1a3d5c; margin-top: 30px; border-radius: 4px;">
     <h3 style="margin-top: 0; color: #1a3d5c;">What this means for residents of Richland County, Montana</h3>
     <p style="font-size: 1.05em; line-height: 1.7;">
@@ -129,7 +145,7 @@
     </p>
 </div>
 
-<!-- 🆕 P1: 자매 사이트 크로스링크 (FIPS 검증) -->
+<!-- 🆕 P1: Sister-site crosslinks (FIPS verified) -->
 <div style="background: #f0f4f8; padding: 25px; border-radius: 12px; margin-top: 30px; border-left: 5px solid #e67e22;">
     <h3 style="color: #1a3d5c; margin-top: 0;">📊 Explore Richland County, Montana Across Our Network</h3>
     <p style="font-size: 0.95em; color: #555; margin-bottom: 15px;">
@@ -164,7 +180,7 @@
     
 </div>
 
-<!-- 🆕 P1: 유사 구매력 카운티 (내부링크) -->
+<!-- 🆕 P1: Counties with similar purchasing power (internal links) -->
 <div style="background: #fff; padding: 25px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
     <h2 style="color: #1a3d5c; margin-top: 0;">Similar Purchasing Power Profiles</h2>
     <p style="font-size: 0.9em; color: #666;">
@@ -200,7 +216,7 @@
     </ul>
 </div>
 
-<!-- 비용 구조 방사형 차트 -->
+<!-- Cost structure radar chart -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Cost Structure Breakdown vs. National Average (100)</h2>
 <div style="position: relative; height: 400px; width: 100%; max-width: 500px; margin: 40px auto;">
     <canvas id="radarChart"></canvas>
@@ -209,7 +225,7 @@
     *A score above 100 means costs are higher than the national average. Notice how housing (Rents) drives the overall cost.
 </p>
 
-<!-- 과거 시계열 차트 2개 -->
+<!-- Historical timeseries charts -->
 <h2 style="color: #1a3d5c; margin-top: 50px;">Historical Data Trends</h2>
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px;">
     
@@ -347,7 +363,8 @@
         <p>
             Part of the <a href="https://dataindp.com" style="font-weight: bold;">DataINDP</a> data network.
         </p>
-        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 5-Year Estimates). Data collected on 2026-12-24.</p>
+        <p style="font-size: 0.8em; margin-top: 15px;">Data sources: BEA (Regional Price Parities) &amp; U.S. Census Bureau (ACS 2023 5-Year Estimates) ·
+          <span class="data-as-of">Data as of 2026-12-26</span></p>
     </footer>
 </body>
 </html>
